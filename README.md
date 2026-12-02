@@ -6,7 +6,7 @@
 
 🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜
 
-🛂 **Visa: day 31 of 90** · limit Thu 28 Jan · 59 days left
+🛂 **Visa: day 33 of 90** · limit Thu 28 Jan · 57 days left
 
 ## ⏰ Overdue
 
@@ -26,14 +26,15 @@
 - [ ] [South tour: book or skip](https://github.com/lennertknippenberg-stack/brazil-trip-2026/issues/25) · was due Sun 15 Nov
 - [ ] [Balneário Camboriú / Praia Brava stay booked (~30 Nov to 7 Dec)](https://github.com/lennertknippenberg-stack/brazil-trip-2026/issues/24) · was due Sun 15 Nov
 - [ ] [Curitiba stay booked (~7 Dec to mid-January)](https://github.com/lennertknippenberg-stack/brazil-trip-2026/issues/39) · was due Fri 20 Nov
+- [ ] [Flight home to Brussels booked (mid-January at the latest)](https://github.com/lennertknippenberg-stack/brazil-trip-2026/issues/26) · was due Mon 30 Nov
+- [ ] [Decide: short Rio visit before flying home? (optional)](https://github.com/lennertknippenberg-stack/brazil-trip-2026/issues/40) · was due Tue 01 Dec
 
 ## 👉 Next up
 
-- [ ] [Flight home to Brussels booked (mid-January at the latest)](https://github.com/lennertknippenberg-stack/brazil-trip-2026/issues/26) · **Mon 30 Nov**
-- [ ] [Decide: short Rio visit before flying home? (optional)](https://github.com/lennertknippenberg-stack/brazil-trip-2026/issues/40) · **Tue 01 Dec**
 - [ ] [Clients told: off 24 Dec to 2 Jan](https://github.com/lennertknippenberg-stack/brazil-trip-2026/issues/27) · **Thu 10 Dec**
 - [ ] [Visa check: leaving as planned](https://github.com/lennertknippenberg-stack/brazil-trip-2026/issues/30) · **Sun 10 Jan**
 - [ ] [Helicopter tour (only if you do a short Rio visit)](https://github.com/lennertknippenberg-stack/brazil-trip-2026/issues/31) · **Fri 15 Jan**
+- [ ] [Fly home](https://github.com/lennertknippenberg-stack/brazil-trip-2026/issues/32) · **Thu 21 Jan**
 
 ## 📊 Phases
 
@@ -56,4 +57,4 @@
 
 **How it works:** every task is an issue. Close it when it's done. This page updates itself every morning and whenever an issue changes.
 
-📄 [Master plan (details, budget, stays)](https://claude.ai/code/artifact/34968c96-3842-4b4a-8ebb-d26ef0847290) · 📅 BRAZIL calendar for times · updated 30 Nov 20:59 (Sao Paulo)
+📄 [Master plan (details, budget, stays)](https://claude.ai/code/artifact/34968c96-3842-4b4a-8ebb-d26ef0847290) · 📅 BRAZIL calendar for times · updated 02 Dec 05:43 (Sao Paulo)
